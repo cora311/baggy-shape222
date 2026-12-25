@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "npx drizzle-kit migrate && npx tsx src/db/seed.ts && npm run build"
+}
